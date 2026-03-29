@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>Arzt KI</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(MARKETING_VERSION)</string>
+    <key>CFBundleVersion</key>
+    <string>$(CURRENT_PROJECT_VERSION)</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>NSCameraUsageDescription</key>
+    <string>Arzt KI benötigt die Kamera, damit du Fotos direkt für eine vorsichtige Ersteinschätzung aufnehmen kannst.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Arzt KI benötigt Zugriff auf deine Fotos, damit du Bilder für den Chat oder die Analyse auswählen kannst.</string>
+    <key>OPENROUTER_API_KEY</key>
+    <string>PASTE_YOUR_OPENROUTER_KEY_HERE</string>
+    <key>OPENROUTER_APP_NAME</key>
+    <string>Arzt KI</string>
+    <key>OPENROUTER_CHAT_MODEL</key>
+    <string>google/gemini-3-flash-preview</string>
+    <key>OPENROUTER_SITE_URL</key>
+    <string>https://example.com</string>
+    <key>OPENROUTER_VISION_MODEL</key>
+    <string>google/gemini-3-flash-preview</string>
+    <key>ENABLE_UI_SOUNDS</key>
+    <true/>
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key>
+        <false/>
+    </dict>
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+    <key>YEARLY_PRODUCT_ID</key>
+    <string>arztki.premium.yearly</string>
+    <key>MONTHLY_PRODUCT_ID</key>
+    <string>arztki.premium.monthly</string>
+</dict>
+</plist>
